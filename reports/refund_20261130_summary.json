@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-30",
+  "category": "refund",
+  "article_count": 142,
+  "source_count": 9,
+  "matched_count": 142,
+  "top_entities": [
+    {
+      "name": "FinancialAmount",
+      "count": 70
+    },
+    {
+      "name": "Subsidy",
+      "count": 47
+    },
+    {
+      "name": "TaxBenefit",
+      "count": 33
+    },
+    {
+      "name": "RefundGeneral",
+      "count": 24
+    },
+    {
+      "name": "Eligibility",
+      "count": 23
+    },
+    {
+      "name": "ConsumerProtection",
+      "count": 23
+    },
+    {
+      "name": "RefundType",
+      "count": 19
+    },
+    {
+      "name": "EnergyRebate",
+      "count": 1
+    }
+  ],
+  "sources": {
+    "CPSC Recalls": 4,
+    "IRS Newsroom": 1,
+    "MarketWatch": 18,
+    "Money.com": 12,
+    "Yonhap Economy": 97,
+    "NerdWallet Finance": 4,
+    "TaxAct Blog": 3,
+    "Tax Foundation Blog": 2,
+    "CFPB Newsroom": 1
+  },
+  "generated_at": "2026-11-29T18:21:32.355895+00:00"
+}
